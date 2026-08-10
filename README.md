@@ -152,58 +152,59 @@ e **Banco de Dados**.
         │  Maps / Geo API │
         └─────────────────┘
 
-🖥️ Frontend
+# 🖥️ Frontend
 
-O frontend foi desenvolvido utilizando React.js com Vite.
+O frontend foi desenvolvido utilizando **React.js** com **Vite**.
 
-A aplicação utiliza uma estrutura baseada em componentes, permitindo
-organizar as diferentes funcionalidades da plataforma de forma modular.
+A aplicação utiliza uma estrutura baseada em componentes, permitindo organizar as diferentes funcionalidades da plataforma de forma modular.
 
-Principais tecnologias
-React 18
-Vite
-JavaScript
-Tailwind CSS
-React Router
-Redux Toolkit
-React Redux
-Redux Persist
-Axios
-Lucide React
-React Icons
-React Leaflet
-Leaflet
-React Google Maps
-Swiper
-Embla Carousel
-Sonner
-React Toastify
+### Principais tecnologias
 
-O projeto utiliza Redux Toolkit e Redux Persist para gerenciamento e
-persistência do estado global da aplicação.
+- React 18
+- Vite
+- JavaScript
+- Tailwind CSS
+- React Router
+- Redux Toolkit
+- React Redux
+- Redux Persist
+- Axios
+- Lucide React
+- React Icons
+- React Leaflet
+- Leaflet
+- React Google Maps
+- Swiper
+- Embla Carousel
+- Sonner
+- React Toastify
 
-⚙️ Backend
+O projeto utiliza **Redux Toolkit** e **Redux Persist** para gerenciamento e persistência do estado global da aplicação.
 
-O backend foi desenvolvido utilizando Node.js e Express, sendo
-responsável pela lógica da aplicação, autenticação, processamento dos
-dados e comunicação com o banco de dados.
+---
 
-Principais tecnologias
-Node.js
-Express
-MongoDB
-Mongoose
-JWT
-Bcrypt
-CORS
-Multer
-Cloudinary
-Nodemailer
-Dotenv
-Cookie Parser
+# ⚙️ Backend
+
+O backend foi desenvolvido utilizando **Node.js** e **Express**, sendo responsável pela lógica da aplicação, autenticação, processamento dos dados e comunicação com o banco de dados.
+
+### Principais tecnologias
+
+- Node.js
+- Express
+- MongoDB
+- Mongoose
+- JWT
+- Bcrypt
+- CORS
+- Multer
+- Cloudinary
+- Nodemailer
+- Dotenv
+- Cookie Parser
 
 A API é organizada através de:
 
+```text
 Routes
    ↓
 Controllers
@@ -211,16 +212,19 @@ Controllers
 Models
    ↓
 MongoDB
-🗄️ Banco de dados
+```
 
-O projeto utiliza MongoDB como banco de dados.
+---
 
-A escolha do MongoDB foi relacionada à sua flexibilidade para modelagem
-dos dados da plataforma e armazenamento das informações de usuários,
-produtos, empresas e interesses.
+# 🗄️ Banco de dados
+
+O projeto utiliza **MongoDB** como banco de dados.
+
+A escolha do MongoDB foi relacionada à sua flexibilidade para modelagem dos dados da plataforma e armazenamento das informações de usuários, produtos, empresas e interesses.
 
 Entre as principais entidades utilizadas estão:
 
+```text
 Usuario
    │
    ├── Empresa
@@ -228,7 +232,13 @@ Usuario
    ├── Produto
    │
    └── Interesse
-📁 Estrutura do projeto
+```
+
+---
+
+# 📁 Estrutura do projeto
+
+```text
 promocoes/
 │
 ├── backend/
@@ -293,58 +303,65 @@ promocoes/
 │   └── vite.config.js
 │
 └── .gitignore
-🔐 Autenticação
+```
 
-A aplicação possui autenticação de usuários e controle de acesso às
-funcionalidades da plataforma.
+---
+
+# 🔐 Autenticação
+
+A aplicação possui autenticação de usuários e controle de acesso às funcionalidades da plataforma.
 
 O backend utiliza:
 
-JWT para autenticação;
-Bcrypt para tratamento de senhas;
-Middleware de autenticação;
-Cookies para gerenciamento da sessão.
+- JWT para autenticação;
+- Bcrypt para tratamento de senhas;
+- Middleware de autenticação;
+- Cookies para gerenciamento da sessão.
 
 O frontend possui componentes específicos para:
 
+```text
 Cadastro
 Login
 Esqueci minha senha
 Redefinição de senha
 Rotas protegidas
-🖼️ Gerenciamento de imagens
+```
 
-O armazenamento das imagens é realizado através do Cloudinary.
+---
 
-O backend utiliza Multer e Data URI para processar os arquivos enviados
-pela aplicação antes da integração com o serviço de armazenamento.
+# 🖼️ Gerenciamento de imagens
 
-O banco de dados mantém as referências das imagens, evitando depender
-do armazenamento local do servidor.
+O armazenamento das imagens é realizado através do **Cloudinary**.
 
-🗺️ Localização
+O backend utiliza **Multer** e **Data URI** para processar os arquivos enviados pela aplicação antes da integração com o serviço de armazenamento.
 
-A plataforma possui recursos de localização para auxiliar o consumidor
-na descoberta dos estabelecimentos.
+O banco de dados mantém as referências das imagens, evitando depender do armazenamento local do servidor.
+
+---
+
+# 🗺️ Localização
+
+A plataforma possui recursos de localização para auxiliar o consumidor na descoberta dos estabelecimentos.
 
 O sistema permite:
 
-Exibir a localização do estabelecimento;
-Visualizar o estabelecimento no mapa;
-Calcular a distância;
-Traçar o caminho até a loja.
+- Exibir a localização do estabelecimento;
+- Visualizar o estabelecimento no mapa;
+- Calcular a distância;
+- Traçar o caminho até a loja.
 
-A documentação do projeto descreve a utilização da API do Google Maps
-para esses recursos geoespaciais.
+A documentação do projeto descreve a utilização da API do **Google Maps** para esses recursos geoespaciais.
 
-A implementação atual do frontend também possui integração com
-Leaflet / React Leaflet.
+A implementação atual do frontend também possui integração com **Leaflet / React Leaflet**.
 
-🔄 Fluxo principal
+---
 
-O fluxo principal da plataforma pode ser representado da seguinte
-forma:
+# 🔄 Fluxo principal
 
+O fluxo principal da plataforma pode ser representado da seguinte forma:
+
+```text
                  USUÁRIO
                     │
           ┌─────────┴─────────┐
@@ -376,154 +393,199 @@ forma:
               Comerciante
               visualiza
               interessados
-🧪 Testes
+```
 
-Durante o desenvolvimento, o Postman foi utilizado para testar e
-validar as rotas da API, auxiliando na verificação das requisições e
-respostas do backend.
+---
 
-▶️ Como executar
-Pré-requisitos
+# 🧪 Testes
+
+Durante o desenvolvimento, o **Postman** foi utilizado para testar e validar as rotas da API, auxiliando na verificação das requisições e respostas do backend.
+
+---
+
+# ▶️ Como executar
+
+## Pré-requisitos
 
 Antes de executar o projeto, é necessário possuir:
 
-Node.js
-MongoDB
-Conta/configuração do Cloudinary
-Configuração das integrações de mapas
-Git
-1. Clone o repositório
+- Node.js
+- MongoDB
+- Conta/configuração do Cloudinary
+- Configuração das integrações de mapas
+- Git
+
+---
+
+## 1. Clone o repositório
+
+```bash
 git clone https://github.com/ThaynaAlvarenga/promocoes.git
 cd promocoes
-2. Backend
+```
+
+---
+
+## 2. Backend
+
+```bash
 cd backend
 npm install
+```
 
 Configure as variáveis de ambiente no arquivo:
 
+```text
 backend/.env
+```
 
 Depois execute:
 
+```bash
 npm run dev
+```
 
 ou:
 
+```bash
 npm start
+```
 
 O script atual do backend utiliza:
 
+```json
 "start": "nodemon index.js",
 "dev": "nodemon index.js"
-3. Frontend
+```
+
+---
+
+## 3. Frontend
 
 Em outro terminal:
 
+```bash
 cd frontend
 npm install
+```
 
 Execute o ambiente de desenvolvimento:
 
+```bash
 npm run dev
+```
 
 Para gerar uma build:
 
+```bash
 npm run build
+```
 
 Para visualizar a build:
 
+```bash
 npm run preview
-🔑 Variáveis de ambiente
+```
+
+---
+
+# 🔑 Variáveis de ambiente
 
 As credenciais e configurações privadas não devem ser versionadas.
 
-Utilize arquivos .env localmente.
+Utilize arquivos `.env` localmente.
 
 Exemplo conceitual:
 
+```env
 # Backend
 MONGO_URI=...
 JWT_SECRET=...
 CLOUDINARY_CLOUD_NAME=...
 CLOUDINARY_API_KEY=...
 CLOUDINARY_API_SECRET=...
+```
 
-Os nomes exatos das variáveis devem seguir a configuração utilizada
-no código do projeto.
+> Os nomes exatos das variáveis devem seguir a configuração utilizada no código do projeto.
 
-Nunca publique senhas, tokens, chaves de API ou credenciais no
-repositório.
+**Nunca publique senhas, tokens, chaves de API ou credenciais no repositório.**
 
-📚 Contexto acadêmico
+---
 
-Este projeto foi desenvolvido como Trabalho de Conclusão de Curso
-do curso de Tecnologia em Análise e Desenvolvimento de Sistemas da
-Faculdade Eduvale de Avaré.
+# 📚 Contexto acadêmico
 
-Projeto
+Este projeto foi desenvolvido como **Trabalho de Conclusão de Curso** do curso de **Tecnologia em Análise e Desenvolvimento de Sistemas** da Faculdade Eduvale de Avaré.
 
-Plataforma de Promoções para Potencializar o Comércio Local da Cidade
-de Avaré
+### Projeto
 
-Autora
+**Plataforma de Promoções para Potencializar o Comércio Local da Cidade de Avaré**
 
-Thayna Nunes de Alvarenga
+### Autora
 
-Orientador
+**Thayna Nunes de Alvarenga**
 
-Prof. Esp. Luís Alexandre de Oliveira
+### Orientador
 
-Instituição
+**Prof. Esp. Luís Alexandre de Oliveira**
 
-Faculdade Eduvale de Avaré
+### Instituição
 
-Ano
+**Faculdade Eduvale de Avaré**
 
-2024
+### Ano
 
-📈 Resultados
+**2024**
 
-Após o desenvolvimento e realização dos testes, a plataforma atingiu seu
-objetivo principal de oferecer uma solução para divulgação das promoções
-dos estabelecimentos comerciais de Avaré.
+---
 
-A aplicação foi estruturada para atender tanto consumidores quanto
-comerciantes, facilitando o acesso às ofertas e contribuindo para o
-fortalecimento do comércio local.
+# 📈 Resultados
 
-O projeto também possui possibilidades de evolução relacionadas à
-segurança, usabilidade e expansão das funcionalidades.
+Após o desenvolvimento e realização dos testes, a plataforma atingiu seu objetivo principal de oferecer uma solução para divulgação das promoções dos estabelecimentos comerciais de Avaré.
 
-🚧 Possíveis evoluções
+A aplicação foi estruturada para atender tanto consumidores quanto comerciantes, facilitando o acesso às ofertas e contribuindo para o fortalecimento do comércio local.
+
+O projeto também possui possibilidades de evolução relacionadas à segurança, usabilidade e expansão das funcionalidades.
+
+---
+
+# 🚧 Possíveis evoluções
 
 Entre os pontos que podem ser explorados futuramente estão:
 
-Melhorias de segurança;
-Melhorias de usabilidade;
-Expansão das funcionalidades;
-Evolução da experiência do consumidor;
-Novos recursos para comerciantes;
-Novas integrações;
-Evolução dos recursos de localização.
+- Melhorias de segurança;
+- Melhorias de usabilidade;
+- Expansão das funcionalidades;
+- Evolução da experiência do consumidor;
+- Novos recursos para comerciantes;
+- Novas integrações;
+- Evolução dos recursos de localização.
 
-Esses pontos estão alinhados às possibilidades de evolução mencionadas
-na conclusão do projeto acadêmico.
+Esses pontos estão alinhados às possibilidades de evolução mencionadas na conclusão do projeto acadêmico.
 
-👩‍💻 Autora
+---
+
+# 👩‍💻 Autora
+
 <div align="center">
-Thayna Nunes de Alvarenga
 
-Software Engineer · Full Stack Developer
+### Thayna Nunes de Alvarenga
 
-Desenvolvimento de aplicações web, APIs, integração de sistemas,
-automação e soluções orientadas a tecnologia.
+**Software Engineer · Full Stack Developer**
+
+Desenvolvimento de aplicações web, APIs, integração de sistemas, automação e soluções orientadas a tecnologia.
 
 <br>
 
+<a href="https://github.com/ThaynaAlvarenga">
+  <img src="https://img.shields.io/badge/GitHub-ThaynaAlvarenga-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
+
 </div>
+
+---
+
 <div align="center">
 
-⭐ Se este projeto foi interessante para você, considere deixar uma
-estrela no repositório.
+⭐ Se este projeto foi interessante para você, considere deixar uma estrela no repositório.
 
-</div> ```
+</div>
